@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420">
+<defs>
+<linearGradient id="sky" x2="1" y2="0.24"><stop stop-color="#0e1318"/><stop offset=".56" stop-color="#112126"/><stop offset="1" stop-color="#133c39"/></linearGradient>
+<linearGradient id="plate" x2="0.1" y2="1"><stop stop-color="#c1fbe6" stop-opacity=".37"/><stop offset="1" stop-color="#1b786a" stop-opacity=".04"/></linearGradient>
+<pattern id="grid" width="128" height="74" patternUnits="userSpaceOnUse"><path d="M0 0L128 74M0 74L128 0M64 37v37M0 0v37M128 0v37" fill="none" stroke="#99ffdf" stroke-opacity=".1"/></pattern>
+<linearGradient id="fade"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<mask id="mask"><rect width="1600" height="420" fill="url(#fade)"/></mask>
+</defs>
+<rect width="1600" height="420" rx="26" fill="url(#sky)"/>
+<rect width="1600" height="420" rx="26" fill="url(#grid)" mask="url(#mask)"/>
+<g transform="translate(1270 206)" stroke="#67e6c0" stroke-width="1.5">
+<path d="M-220 34V-86M220 34V-86M0 164V35" stroke-opacity=".65" stroke-dasharray="6 6"/>
+<g transform="translate(0 65)"><path d="M-220 0L0 -110L220 0L0 110Z" fill="#16584f" fill-opacity="0.32"/><path d="M-220 0v10L0 120L220 10V0L0 110Z" fill="#157966" stroke-opacity=".48"/></g><g transform="translate(0 10)"><path d="M-220 0L0 -110L220 0L0 110Z" fill="#16584f" fill-opacity="0.32"/><path d="M-220 0v10L0 120L220 10V0L0 110Z" fill="#157966" stroke-opacity=".48"/></g><g transform="translate(0 -45)"><path d="M-220 0L0 -110L220 0L0 110Z" fill="url(#plate)" fill-opacity="1"/><path d="M-220 0v10L0 120L220 10V0L0 110Z" fill="#157966" stroke-opacity=".48"/></g>
+<path d="M-107 -62L0 -115L107 -62L0 -9Z" fill="#61eac2"/><path d="M-107 -62v16L0 7L107 -46V-62L0 -9Z" fill="#109c83"/><path d="M-56 -109L0 -137L56 -109L0 -81Z" fill="#ceffef" stroke="none"/>
+</g>
+<g transform="translate(75 64) scale(.68)"><path fill="#60EAC1" d="M12 31L36 17V68L65 85V111L12 80Z"/><path fill="#12aa93" d="M65 85L93 69V45L116 31V80L65 111Z"/><path fill="#BBFCEB" d="M41 41L65 27L89 41L65 54Z"/></g>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="180" y="118" fill="#a1cfca" font-size="25" letter-spacing="6">LUMSCENA  /  光合造境</text>
+<text x="78" y="252" fill="#f4fcfa" font-size="105" font-weight="700" letter-spacing="-4">LumScena <tspan fill="#64ebc1">Vault</tspan></text>
+<text x="86" y="331" fill="#c4d7d8" font-size="34" letter-spacing="1">Shared asset library for Unreal Engine</text></g>
+</svg>
