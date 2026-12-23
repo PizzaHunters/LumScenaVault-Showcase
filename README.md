@@ -1,6 +1,6 @@
 <p align="center"><img src="media/cover.svg" width="100%" alt="LumScena Vault · 光合造境 · Unreal Engine 共享资产库"></p>
 
-<p align="center"><b>简体中文</b>　/　<a href="README.en.md">English</a>　　 <a href="docs/guide.md">操作指南</a>　·　<a href="docs/guide.md#faq">常见问题</a>　·　<a href="https://github.com/Smokemans/LumScenaVault-Showcase/issues">反馈问题</a></p>
+<p align="center"><b>简体中文</b>　/　<a href="README.en.md">English</a>　　 <a href="docs/guide.md">操作指南</a>　·　<a href="docs/guide.md#faq">常见问题</a>　·　<a href="https://github.com/PizzaHunters/LumScenaVault-Showcase/issues">反馈问题</a></p>
 
 # LumScena Vault · 虚幻引擎共享资产库
 
@@ -10,9 +10,9 @@
 
 ## 91 秒演示 · 从入库到跨项目复用
 
-[![观看 LumScena Vault 横版演示](media/video/LumScena-Vault-Cover.png)](https://raw.githubusercontent.com/Smokemans/LumScenaVault-Showcase/main/media/video/LumScena-Vault-16x9.mp4)
+[![观看 LumScena Vault 横版演示](media/video/LumScena-Vault-Cover.png)](https://raw.githubusercontent.com/PizzaHunters/LumScenaVault-Showcase/main/media/video/LumScena-Vault-16x9.mp4)
 
-**[观看横版视频](https://raw.githubusercontent.com/Smokemans/LumScenaVault-Showcase/main/media/video/LumScena-Vault-16x9.mp4)**　·　中文配音与字幕　·　01:31
+**[下载横版视频（MP4）](https://raw.githubusercontent.com/PizzaHunters/LumScenaVault-Showcase/main/media/video/LumScena-Vault-16x9.mp4)**　·　中文配音与字幕　·　01:31
 
 ## 资产库界面
 
@@ -68,4 +68,4 @@
 
 ---
 
-**光合造境 · LumScena**　｜　[使用指南](docs/guide.md)  ·  [English](README.en.md)  ·  [问题反馈](https://github.com/Smokemans/LumScenaVault-Showcase/issues)
+**光合造境 · LumScena**　｜　[使用指南](docs/guide.md)  ·  [English](README.en.md)  ·  [问题反馈](https://github.com/PizzaHunters/LumScenaVault-Showcase/issues)

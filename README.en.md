@@ -1,6 +1,6 @@
 ![LumScena Vault — a shared asset library for Unreal Engine](media/cover.svg)
 
-[简体中文](README.md)　/　**English**　 · 　[操作指南](docs/guide.md)　 · 　[Report an issue](https://github.com/Smokemans/LumScenaVault-Showcase/issues)
+[简体中文](README.md)　/　**English**　 · 　[操作指南](docs/guide.md)　 · 　[Report an issue](https://github.com/PizzaHunters/LumScenaVault-Showcase/issues)
 
 # LumScena Vault
 
@@ -8,9 +8,9 @@ Find a prop from another Unreal project, inspect its materials and dependencies,
 
 ## A 91-second product tour
 
-[![Watch the LumScena Vault landscape tour](media/video/LumScena-Vault-Cover.png)](https://raw.githubusercontent.com/Smokemans/LumScenaVault-Showcase/main/media/video/LumScena-Vault-16x9.mp4)
+[![Watch the LumScena Vault landscape tour](media/video/LumScena-Vault-Cover.png)](https://raw.githubusercontent.com/PizzaHunters/LumScenaVault-Showcase/main/media/video/LumScena-Vault-16x9.mp4)
 
-**[Watch the video](https://raw.githubusercontent.com/Smokemans/LumScenaVault-Showcase/main/media/video/LumScena-Vault-16x9.mp4)** · Mandarin narration and Chinese captions · 01:31
+**[Download the video (MP4)](https://raw.githubusercontent.com/PizzaHunters/LumScenaVault-Showcase/main/media/video/LumScena-Vault-16x9.mp4)** · Mandarin narration and Chinese captions · 01:31
 
 ## Library view
 
