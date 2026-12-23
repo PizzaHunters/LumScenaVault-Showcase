@@ -8,6 +8,14 @@
 
 例如，场景美术想复用另一个项目里的休闲椅。打开 Vault，找到椅子蓝图，就可以沿着依赖列表查看它使用的网格和材质。导入前还能检查当前项目有没有同路径的资产。
 
+## 91 秒演示 · 从入库到跨项目复用
+
+[![观看 LumScena Vault 横版演示](media/video/LumScena-Vault-Cover.png)](https://raw.githubusercontent.com/Smokemans/LumScenaVault-Showcase/main/media/video/LumScena-Vault-16x9.mp4)
+
+**[观看横版视频](https://raw.githubusercontent.com/Smokemans/LumScenaVault-Showcase/main/media/video/LumScena-Vault-16x9.mp4)**　·　中文配音与字幕　·　01:31
+
+## 资产库界面
+
 ![UE 资产库界面，左侧分类、中间缩略图和右侧资产详情](media/library.png)
 
 > **演示环境**　LumScena Vault 1.1.0 · Unreal Engine 5.8.4 · Windows 64 位<br>

@@ -6,6 +6,14 @@
 
 Find a prop from another Unreal project, inspect its materials and dependencies, and bring it into your current project without leaving the editor.
 
+## A 91-second product tour
+
+[![Watch the LumScena Vault landscape tour](media/video/LumScena-Vault-Cover.png)](https://raw.githubusercontent.com/Smokemans/LumScenaVault-Showcase/main/media/video/LumScena-Vault-16x9.mp4)
+
+**[Watch the video](https://raw.githubusercontent.com/Smokemans/LumScenaVault-Showcase/main/media/video/LumScena-Vault-16x9.mp4)** · Mandarin narration and Chinese captions · 01:31
+
+## Library view
+
 ![Library overview with collections, asset tiles and the details inspector](media/library.png)
 
 **Tested environment** — Unreal Engine 5.8.4, Windows x64, LumScena Vault 1.1.0. Screenshots show the editor running with illustrative catalog entries and original sample renders.
