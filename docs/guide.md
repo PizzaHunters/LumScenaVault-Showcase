@@ -17,6 +17,10 @@
 4. 打开项目，在 **Edit → Plugins** 中搜索 **LumScena Vault**，启用并重启编辑器。
 5. 进入 **Tools → LumScena Vault**。运行需要 **Python Editor Script Plugin** 和 **Editor Scripting Utilities**。
 
+### 选择界面语言
+
+打开 **Edit → Editor Preferences → Region & Language → Editor Language**，选择简体中文或英文。Vault 使用 UE 原生本地化资源，其他语言回退到英文。若界面没有立即刷新，关闭并重新打开面板，必要时重启 UE。此设置不会重命名共享库中的资产或分类。
+
 <a id="connect"></a>
 ## 02　连接一个库
 
@@ -49,7 +53,7 @@
 - **Collections** 浏览人为整理的分类。**Folders** 查看原有目录。找不到条目时，先回到 **All Assets**，清空搜索词和标签过滤，再检查类型页签。
 - 使用 **List** 核对长文件名，切回 **Grid** 查看缩略图。底部滑块可调节网格大小。
 - **Favorite** 将常用条目加入收藏。收藏与最近查看记录按库保存在本机。
-- 本地项目中已有对应的 Actor 蓝图时，使用 **3D View** 查看本地副本。按住 Alt 加鼠标左键旋转，中键平移，滚轮缩放。库缩略图和本地副本可能来自不同版本。
+- 当前项目中已有对应资产时，双击条目或点击 **3D View（三维视图）** 只读预览本地副本。支持静态网格体、骨骼网格体、骨骼、材质、材质实例和 Actor 蓝图。只存在于共享库中的资产须先导入。按住 Alt 加鼠标左键旋转，中键平移，滚轮缩放。库缩略图和本地副本可能来自不同版本。
 
 ![列表模式查看资产名称及类型](../media/list.png)
 
@@ -92,4 +96,4 @@
 确认动画与角色使用兼容的骨骼，并检查目标项目所需的插件。资产转移不会自动完成动画重定向。
 
 **需要反馈问题？**<br>
-[提交问题](https://github.com/Smokemans/LumScenaVault-Showcase/issues/new)，提供 UE 版本、插件版本、操作步骤和预期结果。请先遮挡用户名、内部路径及未公开素材，勿上传工程或安装包。
+[提交问题](https://github.com/PizzaHunters/LumScenaVault-Showcase/issues/new)，提供 UE 版本、插件版本、操作步骤和预期结果。请先遮挡用户名、内部路径及未公开素材，勿上传工程或安装包。

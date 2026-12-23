@@ -8,6 +8,8 @@
 
 例如，场景美术想复用另一个项目里的休闲椅。打开 Vault，找到椅子蓝图，就可以沿着依赖列表查看它使用的网格和材质。导入前还能检查当前项目有没有同路径的资产。
 
+**UE 5.8.4 · Win64 · 简体中文 / English · HDRI 只读预览**
+
 ## 91 秒演示 · 从入库到跨项目复用
 
 [![观看 LumScena Vault 横版演示](media/video/LumScena-Vault-Cover.png)](https://raw.githubusercontent.com/PizzaHunters/LumScenaVault-Showcase/main/media/video/LumScena-Vault-16x9.mp4)
@@ -19,7 +21,52 @@
 ![UE 资产库界面，左侧分类、中间缩略图和右侧资产详情](media/library.png)
 
 > **演示环境**　LumScena Vault 1.1.0 · Unreal Engine 5.8.4 · Windows 64 位<br>
-> 截图来自独立的 UE 演示工程，使用自制家具缩略图和示例数据。此仓库仅展示产品和文档，不提供源码、插件安装包或示例资产下载。
+> 家具示例使用自制缩略图，材质流程使用编辑器实拍截图。此仓库仅展示产品和文档，不提供源码、插件安装包或示例资产下载。
+
+## 跟随 UE 编辑器语言
+
+LumScena Vault 使用 UE 原生本地化。团队成员可以用不同语言浏览同一个库。插件提供**简体中文和英文**，其他编辑器语言回退到英文。部分底层诊断信息仍为英文。
+
+在 **编辑 → 编辑器偏好设置 → 区域和语言 → 编辑器语言** 中切换。若当前面板仍显示旧文案，重新打开面板，必要时重启编辑器。
+
+| 英文界面 | 简体中文界面 | 用途 |
+|---|---|---|
+| Send to Library | 发送到资产库 | 上传所选资产 |
+| Characters → Male / Female / Child | 角色 → 男性 / 女性 / 儿童 | 按角色分类浏览 |
+| Dependencies | 依赖项 | 查看关联资产 |
+| Import to Project | 导入项目 | 将所选内容复制到当前项目 |
+
+切换语言只改变界面及内置分类的显示。资产名称、包路径、用户标签和备注保持原样。
+
+## 图解 · 一份材质和四张贴图
+
+以下截图来自 UE 英文界面。点开图片可查看大图。库路径为示例，请使用团队实际配置。
+
+### 连接并浏览
+
+在 **工具** 菜单打开插件，选择包含 `Content`、`Meta` 和 `library.db` 的根目录。分类按用途整理资产，文件夹保留原目录结构。
+
+| 01 · 打开插件并连接资产库 | 02 · 浏览资产库 |
+|:---:|:---:|
+| [![打开插件并连接资产库](media/walkthrough/01.png)](media/walkthrough/01.png) | [![浏览资产库](media/walkthrough/02.png)](media/walkthrough/02.png) |
+
+### 上传并核对
+
+在内容浏览器右键选择 **发送到 LumScena Vault**。示例中只选中了 `M_PBR`，上传预览列出了另外四张贴图。确认依赖后，选择分类并添加标签。
+
+| 03 · 核对上传清单 | 04 · 查看材质详情 |
+|:---:|:---:|
+| [![核对上传清单](media/walkthrough/03.png)](media/walkthrough/03.png) | [![查看材质详情](media/walkthrough/04.png)](media/walkthrough/04.png) |
+
+### 只读预览与跨项目导入
+
+源项目已有本地副本时，双击条目即可在 UE 原生 HDRI 场景中查看。支持静态网格体、骨骼网格体、骨骼、材质、材质实例和 Actor 蓝图。按住 **Alt + 左键** 旋转，中键平移，滚轮缩放。
+
+在目标项目里展开 **依赖项**，选择 **导入项目** 并核对路径。仅在共享库中的资产需要先导入才能三维预览。覆盖前请备份本地修改。
+
+| 05 · 只读 HDRI 预览 | 06 · 检查依赖并导入 |
+|:---:|:---:|
+| [![只读 HDRI 预览](media/walkthrough/05.png)](media/walkthrough/05.png) | [![检查依赖并导入](media/walkthrough/06.png)](media/walkthrough/06.png) |
 
 ## 第一次使用
 
